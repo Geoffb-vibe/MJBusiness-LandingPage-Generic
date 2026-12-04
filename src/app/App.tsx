@@ -134,8 +134,8 @@ const translations = {
       estimateIncludes: "Includes all fees",
       schoolReceives: "Your business receives",
       schoolFees: "Fee for your business",
-      viewBreakdown: "View rate breakdown",
-      hideBreakdown: "Hide rate breakdown",
+      viewBreakdown: "View breakdown",
+      hideBreakdown: "Hide breakdown",
       baseRate: "Base exchange rate",
       allInRate: "All-in rate (VET)",
       liveRates: "Live rates",
@@ -222,7 +222,12 @@ const translations = {
         {
           question: "How does my customer pay?",
           answer:
-            "Share a payment link by email, WhatsApp or your usual communication channel. Your customer sees the total in reais and pays with Pix through their own Brazilian banking app. They don’t need a Money Jar account or another app.",
+            "You can share a payment link by email, WhatsApp or your usual communication channel. Your customer sees the total in reais and pays with Pix through their own Brazilian banking app. They don’t need a Money Jar account or another app.",
+        },
+        {
+          question: "What fees does my customer pay?",
+          answer:
+            "Your customer pays the requested amount plus a combined fees, taxes and exchange rate called VET (Valor Efetivo Total). They see the full payment cost in reais before paying. This amount is fixed when they generate their Pix code and remains locked for one hour.",
         },
         {
           question: "When are euros sent to my business account?",
@@ -233,11 +238,6 @@ const translations = {
           question: "Do I need a Brazilian bank account?",
           answer:
             "No. Your customer pays in reais by Pix into Money Jar’s local collection account in Brazil. We convert the payment to euros and send it to your business account, such as AIB or Bank of Ireland. You don’t need to open or manage a Brazilian account.",
-        },
-        {
-          question: "What exchange rate does my customer see?",
-          answer:
-            "Your customer sees an all-in exchange rate that includes all Money Jar fees before paying. Their total payment amount in reais is fixed when they generate their Pix code and remains locked for one hour.",
         },
         {
           question: "How do I track payments and match them to invoices?",
@@ -439,19 +439,19 @@ const translations = {
       estimated: "Estimativa ao vivo",
       estimateIncludes: "Inclui todas as tarifas",
       schoolReceives: "Sua empresa recebe",
-      schoolFees: "Taxa para sua empresa",
-      viewBreakdown: "Ver detalhes da taxa",
-      hideBreakdown: "Ocultar detalhes da taxa",
+      schoolFees: "Tarifa para sua empresa",
+      viewBreakdown: "Ver detalhes",
+      hideBreakdown: "Ocultar detalhes",
       baseRate: "Taxa de câmbio base",
-      allInRate: "Taxa completa (VET)",
-      liveRates: "Taxas ao vivo",
+      allInRate: "Valor Efetivo Total (VET)",
+      liveRates: "Cotação ao vivo",
       brlExplanation:
         "Os valores de exemplo são estimativas ilustrativas. O valor final em reais é definido quando o cliente gera o código Pix e fica bloqueado por uma hora.",
       emptyAmount: "Informe um valor para ver uma estimativa.",
       invalidAmount: "Informe um valor maior que zero.",
       unavailable:
         "Não há uma estimativa disponível para esta rota no momento.",
-      noFee: "Sem taxa",
+      noFee: "Sem tarifa",
       availabilityLive: "Disponível hoje",
       availabilityLiveBody: "Real → euro com pagamentos via Pix.",
       availabilitySoon: "Em breve",
@@ -529,7 +529,12 @@ const translations = {
         {
           question: "Como meu cliente paga?",
           answer:
-            "Compartilhe um link de pagamento por e-mail, WhatsApp ou pelo canal de comunicação que já utiliza. O cliente vê o total em reais e paga com Pix pelo próprio aplicativo bancário brasileiro. Não precisa de uma conta Money Jar nem de outro aplicativo.",
+            "Você pode compartilhar um link de pagamento por e-mail, WhatsApp ou pelo canal de comunicação que já utiliza. O cliente vê o total em reais e paga com Pix pelo próprio aplicativo bancário brasileiro. Não precisa de uma conta Money Jar nem de outro aplicativo.",
+        },
+        {
+          question: "Quais tarifas meu cliente paga?",
+          answer:
+            "Seu cliente paga o valor solicitado mais uma combinação de tarifas, impostos e taxa de câmbio chamada VET (Valor Efetivo Total). Ele vê o custo total do pagamento em reais antes de pagar. Esse valor é definido quando gera o código Pix e permanece fixo por uma hora.",
         },
         {
           question: "Quando os euros são enviados à conta da minha empresa?",
@@ -540,11 +545,6 @@ const translations = {
           question: "Preciso de uma conta bancária brasileira?",
           answer:
             "Não. Seu cliente paga em reais via Pix para a conta de recebimento local da Money Jar no Brasil. Convertemos o pagamento para euros e transferimos o valor para a conta bancária da sua empresa, por exemplo, no AIB ou no Bank of Ireland. Você não precisa abrir nem administrar uma conta bancária no Brasil.",
-        },
-        {
-          question: "Qual taxa de câmbio meu cliente vê?",
-          answer:
-            "Seu cliente vê uma taxa de câmbio com todos os custos incluídos, incluindo todas as taxas da Money Jar, antes de efetuar o pagamento. O valor total a pagar em reais é definido quando ele gera o código Pix e permanece fixo por uma hora.",
         },
         {
           question:
@@ -748,11 +748,11 @@ const translations = {
       estimateIncludes: "Incluye todas las comisiones",
       schoolReceives: "Su empresa recibe",
       schoolFees: "Comisión para su empresa",
-      viewBreakdown: "Ver desglose del tipo de cambio",
-      hideBreakdown: "Ocultar desglose del tipo de cambio",
+      viewBreakdown: "Ver desglose",
+      hideBreakdown: "Ocultar desglose",
       baseRate: "Tipo de cambio base",
-      allInRate: "Tipo de cambio integral (VET)",
-      liveRates: "Tipos en directo",
+      allInRate: "Coste total de la operación (VET)",
+      liveRates: "Tipo de cambio en directo",
       brlExplanation:
         "Las cifras de ejemplo son estimaciones ilustrativas. El importe final en reales se fija cuando el cliente genera su código Pix y queda bloqueado durante una hora.",
       emptyAmount: "Introduzca un importe para ver una estimación.",
@@ -837,7 +837,12 @@ const translations = {
         {
           question: "¿Cómo paga mi cliente?",
           answer:
-            "Comparta un enlace de pago por correo, WhatsApp o su canal de comunicación habitual. El cliente ve el total en reales y paga con Pix desde su propia aplicación bancaria brasileña. No necesita una cuenta de Money Jar ni otra aplicación.",
+            "Puede compartir un enlace de pago por correo, WhatsApp o su canal de comunicación habitual. El cliente ve el total en reales y paga con Pix desde su propia aplicación bancaria brasileña. No necesita una cuenta de Money Jar ni otra aplicación.",
+        },
+        {
+          question: "¿Qué comisiones paga mi cliente?",
+          answer:
+            "Su cliente paga el importe solicitado más una combinación de comisiones, impuestos y tipo de cambio denominada VET (Valor Efectivo Total). Ve el coste total del pago en reales antes de pagar. Este importe se fija cuando genera el código Pix y permanece bloqueado durante una hora.",
         },
         {
           question: "¿Cuándo se envían los euros a la cuenta de mi empresa?",
@@ -848,11 +853,6 @@ const translations = {
           question: "¿Necesito una cuenta bancaria brasileña?",
           answer:
             "No. Su cliente paga en reales mediante Pix en la cuenta local de recaudación de Money Jar en Brasil. Convertimos el pago a euros y transferimos el importe a la cuenta bancaria de su empresa, por ejemplo, en AIB o Bank of Ireland. No necesita abrir ni gestionar una cuenta bancaria en Brasil.",
-        },
-        {
-          question: "¿Qué tipo de cambio ve mi cliente?",
-          answer:
-            "Su cliente ve un tipo de cambio con todos los costes incluidos, incluidas todas las comisiones de Money Jar, antes de realizar el pago. El importe total que debe pagar en reales queda fijado al generar el código Pix y se mantiene durante una hora.",
         },
         {
           question:
@@ -3072,7 +3072,6 @@ type LegalChrome = {
   backFull: string
   backShort: string
   alsoSee: string
-  view: string
 }
 
 type LegalLocaleData = {
@@ -3353,7 +3352,6 @@ const legalContent: Record<Language, LegalLocaleData> = {
       backFull: "Back to Money Jar Business",
       backShort: "Back",
       alsoSee: "Also see our",
-      view: "View",
     },
   },
   pt: {
@@ -3629,7 +3627,6 @@ const legalContent: Record<Language, LegalLocaleData> = {
       backFull: "Voltar para Money Jar Business",
       backShort: "Voltar",
       alsoSee: "Veja também",
-      view: "Ver",
     },
   },
   es: {
@@ -3905,7 +3902,6 @@ const legalContent: Record<Language, LegalLocaleData> = {
       backFull: "Volver a Money Jar Business",
       backShort: "Volver",
       alsoSee: "Consulte también",
-      view: "Ver",
     },
   },
 }
@@ -4045,15 +4041,6 @@ function LegalLayout({
               {other.label}
             </Button>
           </p>
-          <Button
-            type="button"
-            variant="ghost"
-            onClick={() => navigate(other.page)}
-            className="h-auto gap-1.5 p-0 text-sm font-semibold text-primary hover:bg-transparent hover:text-accent"
-          >
-            {chrome.view}{" "}
-            <ArrowRight aria-hidden="true" className="size-4 rotate-45" />
-          </Button>
         </div>
       </div>
 
